@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Ring -->
+    <path android:strokeColor="#331DE9B6" android:strokeWidth="3"
+        android:pathData="M54,30a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <!-- Doppelter Chevron „Level Up“ -->
+    <path android:strokeColor="#FF1DE9B6" android:strokeWidth="6"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M42,52L54,40L66,52" />
+    <path android:strokeColor="#FF7CF5D6" android:strokeWidth="6"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M42,66L54,54L66,66" />
+</vector>
